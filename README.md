@@ -1,1 +1,2 @@
-# Laba-6
+Vinogorov Alexandr Vladimirovich
+ИС11-25-1
